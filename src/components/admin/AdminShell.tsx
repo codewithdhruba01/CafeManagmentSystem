@@ -178,7 +178,7 @@ export function AdminShell({
 
   return (
     <div className="min-h-screen bg-background p-2 sm:p-4">
-      <div className="mx-auto flex max-w-[1400px] gap-4">
+      <div className="mx-auto flex max-w-350 gap-4">
         {/* Desktop Sidebar */}
         <aside className="hidden lg:block w-60 shrink-0 rounded-3xl border border-border bg-surface shadow-xs sticky top-4 h-[calc(100vh-2rem)]">
           {sidebarContent}
