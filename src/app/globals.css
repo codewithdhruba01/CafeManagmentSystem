@@ -38,3 +38,25 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
 }
+
+.bg-stripes-muted {
+  background-color: light-dark(#f1f0ee, #26221e);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 6px,
+    light-dark(rgba(0, 0, 0, 0.035), rgba(255, 255, 255, 0.04)) 6px,
+    light-dark(rgba(0, 0, 0, 0.035), rgba(255, 255, 255, 0.04)) 12px
+  );
+}
+
+.bg-stripes-accent {
+  background-color: #f25c2a;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 6px,
+    rgba(255, 255, 255, 0.14) 6px,
+    rgba(255, 255, 255, 0.14) 12px
+  );
+}
