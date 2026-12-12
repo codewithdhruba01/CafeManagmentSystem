@@ -15,7 +15,7 @@ export function MenuCard({ item }: MenuCardProps) {
 
   return (
     <article className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-sm transition hover:shadow-md">
-      <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface-muted">
+      <div className="relative aspect-16/10 w-full overflow-hidden bg-surface-muted">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={item.image_url}

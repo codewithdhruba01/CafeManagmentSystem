@@ -162,7 +162,7 @@ export function CartDrawer({ open, onClose }: CartDrawerProps) {
                       value={note}
                       onChange={(e) => updateNote(menuItem.id, e.target.value)}
                       placeholder="Cooking note (e.g. Less sugar, Extra hot)"
-                      className="w-full rounded-lg border border-border bg-surface px-2.5 py-1.5 text-xs text-foreground placeholder:text-muted-foreground focus:border-accent focus:outline-none"
+                      className="w-full rounded-lg border border-border bg-surface px-2.5 py-1.5 text-xs placeholder:text-muted-foreground focus:ring-1 focus:ring-accent focus:outline-none"
                     />
                   </div>
                 ))}
@@ -187,7 +187,7 @@ export function CartDrawer({ open, onClose }: CartDrawerProps) {
                     value={customerName}
                     onChange={(e) => setCustomerName(e.target.value)}
                     placeholder="e.g. Aarav Sharma"
-                    className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm focus:border-accent focus:outline-none"
+                    className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm focus:ring-1 focus:ring-accent focus:outline-none"
                   />
                 </div>
 
@@ -200,7 +200,7 @@ export function CartDrawer({ open, onClose }: CartDrawerProps) {
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="e.g. 9876543210"
-                    className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm focus:border-accent focus:outline-none"
+                    className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm focus:ring-1 focus:ring-accent focus:outline-none"
                   />
                 </div>
 
@@ -240,7 +240,7 @@ export function CartDrawer({ open, onClose }: CartDrawerProps) {
                       value={tableNumber}
                       onChange={(e) => setTableNumber(e.target.value)}
                       placeholder="e.g. 4"
-                      className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm focus:border-accent focus:outline-none"
+                      className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm focus:ring-1 focus:ring-accent focus:outline-none"
                     />
                   </div>
                 )}

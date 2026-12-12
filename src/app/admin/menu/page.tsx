@@ -238,7 +238,7 @@ export default function AdminMenuPage() {
                   required
                   value={form.name}
                   onChange={(e) => setForm({ ...form, name: e.target.value })}
-                  className="w-full rounded-xl border border-border bg-background px-3 py-2 text-sm focus:border-accent focus:outline-none"
+                  className="w-full rounded-xl border border-border bg-background px-3 py-2 text-sm focus:ring-1 focus:ring-accent focus:outline-none"
                 />
               </div>
 
@@ -252,7 +252,7 @@ export default function AdminMenuPage() {
                     onChange={(e) =>
                       setForm({ ...form, category: e.target.value as Category })
                     }
-                    className="w-full rounded-xl border border-border bg-background px-3 py-2 text-sm focus:border-accent focus:outline-none"
+                    className="w-full rounded-xl border border-border bg-background px-3 py-2 text-sm focus:ring-1 focus:ring-accent focus:outline-none"
                   >
                     {CATEGORIES.map((c) => (
                       <option key={c} value={c}>
@@ -272,7 +272,7 @@ export default function AdminMenuPage() {
                     required
                     value={form.price}
                     onChange={(e) => setForm({ ...form, price: e.target.value })}
-                    className="w-full rounded-xl border border-border bg-background px-3 py-2 text-sm focus:border-accent focus:outline-none"
+                    className="w-full rounded-xl border border-border bg-background px-3 py-2 text-sm focus:ring-1 focus:ring-accent focus:outline-none"
                   />
                 </div>
               </div>
@@ -285,7 +285,7 @@ export default function AdminMenuPage() {
                   rows={2}
                   value={form.description}
                   onChange={(e) => setForm({ ...form, description: e.target.value })}
-                  className="w-full rounded-xl border border-border bg-background px-3 py-2 text-sm focus:border-accent focus:outline-none"
+                  className="w-full rounded-xl border border-border bg-background px-3 py-2 text-sm focus:ring-1 focus:ring-accent focus:outline-none"
                 />
               </div>
 
@@ -298,7 +298,7 @@ export default function AdminMenuPage() {
                   value={form.image_url}
                   onChange={(e) => setForm({ ...form, image_url: e.target.value })}
                   placeholder="https://images.unsplash.com/..."
-                  className="w-full rounded-xl border border-border bg-background px-3 py-2 text-sm focus:border-accent focus:outline-none"
+                  className="w-full rounded-xl border border-border bg-background px-3 py-2 text-sm focus:ring-1 focus:ring-accent focus:outline-none"
                 />
               </div>
 

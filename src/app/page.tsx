@@ -91,7 +91,7 @@ export default function CustomerMenuPage() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search coffee, snacks, desserts..."
-              className="w-full rounded-xl border border-border bg-surface py-2.5 pl-9 pr-4 text-sm focus:border-accent focus:outline-none"
+              className="w-full rounded-xl border border-border bg-surface py-2.5 pl-9 pr-4 text-sm focus:ring-1 focus:ring-accent focus:outline-none"
             />
           </div>
 

@@ -64,7 +64,7 @@ export default function AdminLoginPage() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-xl border border-border bg-background px-3 py-2.5 text-sm focus:border-accent focus:outline-none"
+              className="w-full rounded-xl border border-border bg-background px-3 py-2.5 text-sm focus:ring-1 focus:ring-accent focus:outline-none"
             />
           </div>
 
@@ -77,7 +77,7 @@ export default function AdminLoginPage() {
               required
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full rounded-xl border border-border bg-background px-3 py-2.5 text-sm focus:border-accent focus:outline-none"
+              className="w-full rounded-xl border border-border bg-background px-3 py-2.5 text-sm focus:ring-1 focus:ring-accent focus:outline-none"
             />
           </div>
 
